@@ -50,10 +50,10 @@ try:
 
     결과폴더.mkdir(exist_ok=True)
     img = pyautogui.screenshot(region=(start_x, start_y, end_x-start_x, end_y-start_y))
-    저장경로 = 결과폴더 / "서울날씨.png"
-    img.save(저장경로)
     # 지정한 영역을 캡쳐해서 '결과' 폴더에 서울날씨.png 라는 이름으로 저장하며, 사이즈를 지정해줍니다. (시작좌표 x, 시작좌표 y, 크기 x, 크기 y)
     # 크기는 종료좌표에서 시작좌표를 빼서 구합니다.
+    저장경로 = 결과폴더 / "서울날씨.png"
+    img.save(저장경로)
     print(f"스크린샷을 저장했습니다: {저장경로}")
 except pyautogui.FailSafeException:
     print("마우스가 화면 모서리로 옮겨져서 자동화를 멈췄습니다. (FailSafe)")

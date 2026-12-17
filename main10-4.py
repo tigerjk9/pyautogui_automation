@@ -45,9 +45,7 @@ try:
         time.sleep(0.2)
         pyautogui.click()
         time.sleep(0.2)
-        # 주소를 write 로 한 글자씩 치면 한/영 키가 '한글'일 때 엉뚱한 글자로 바뀌므로, 클립보드로 붙여넣습니다.
-        pyperclip.copy("www.naver.com")
-        pyautogui.hotkey(붙여넣기키, "v")
+        pyautogui.write("www.naver.com",interval=0.1)
         time.sleep(0.5)
         pyautogui.write(["enter"])
         time.sleep(로딩_대기)
